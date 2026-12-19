@@ -5,5 +5,5 @@
 :lang(zh-CN) .hero h1,:lang(zh-CN) h2{letter-spacing:-.045em}:lang(zh-CN) .lede{max-width:30em}
 @media(max-width:900px){.wrap{width:calc(100% - 56px)}.hero{grid-template-columns:minmax(232px,1fr) minmax(0,1.25fr);gap:22px}}
 @media(max-width:720px){.wrap{width:calc(100% - 36px)}.masthead{min-height:64px}.masthead nav{gap:14px;font-size:.86rem}.hero,.feature-showcase{grid-template-columns:1fr}.hero{gap:33px;padding-block:46px}.hero h1{font-size:clamp(1.7rem,5.6vw,2.2rem)}.dark-shot,.light-shot{padding:6px}.platform-grid{grid-template-columns:1fr}.platform-grid li{display:grid;grid-template-columns:25px 1fr;align-items:baseline}.platform-grid p{grid-column:2}}
-@media(max-width:420px){.masthead{gap:8px}.masthead nav{gap:8px}.masthead nav a:first-child{display:none}.brand img{width:25px;height:25px}.language{font-size:.77rem;padding:.32rem .4rem}}
+@media(max-width:560px){.masthead{flex-wrap:wrap;gap:4px 12px;padding-block:10px 8px}.masthead nav{order:1;flex:1 0 100%;min-width:0;gap:clamp(12px,4.5vw,24px);font-size:.83rem}.masthead nav a{padding-block:3px}.brand img{width:25px;height:25px}.language{font-size:.77rem;padding:.32rem .4rem}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
